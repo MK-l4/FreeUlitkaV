@@ -1,0 +1,7 @@
+name = "freeulitkavpn"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "FreeUlitka"
+id = "6a5ccffeb903456db1c96f8f54f867e1"
